@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/banner-anime.png" alt="K-ProtoDiff+ anime banner: multiscale temporal prototypes guide diffusion and adaptive local refinement" width="100%"/>
+
 # K-ProtoDiff+
 ### Multiscale Prototype-Guided Diffusion for Time Series Generation
 
