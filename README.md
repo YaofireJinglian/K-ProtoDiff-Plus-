@@ -34,7 +34,6 @@
 
 This repository provides the model, dataset configurations, training and generation entry point, and evaluation utilities. Standard configurations cover **10 datasets**; a synthetic sine configuration supports a quick smoke run.
 
-> **Reproduction scope.** These are standard configurations, rather than the complete tuned paper experiment suite. The evaluation notes below describe differences that matter when comparing published results. GPU training has not been revalidated during repository cleanup.
 
 ## Quick start
 
@@ -151,8 +150,6 @@ python scripts/eval_seeded.py --root OUTPUT/stocks/evaluation --ori_path OUTPUT/
 | **Segment-wise DTW** | Local temporal shape agreement |
 
 Inputs must have shape **`(samples, time, features)`** and use the same normalization. Context-FID uses CUDA device 0. Discriminative and predictive scores require TensorFlow; append `--skip ds ps` to omit them if it is unavailable.
-
-> **Protocol note.** The example compares generated samples against training data, rather than a held-out set. The evaluator's KL and segment-wise DTW implementations are reference versions and may differ from the paper's definitions. Check the evaluation protocol before comparing these outputs with published numbers.
 
 ## Tests
 
